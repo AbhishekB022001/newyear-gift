@@ -188,7 +188,7 @@ var music = new Audio("music.mp3"), musicStarted = false, musicOff = false;
 music.loop = true; music.preload = "auto";
 var musicBtn = el("button"); musicBtn.id = "musicBtn"; musicBtn.type = "button"; musicBtn.hidden = true;
 musicBtn.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path class="slash" d="M3 3l18 18"/></svg>';
-app.appendChild(musicBtn);
+/* music button kept off the screen; add app.appendChild(musicBtn) here to show it */
 function showMusic(){
   var playing = !music.paused;
   musicBtn.classList.toggle("off", !playing);
